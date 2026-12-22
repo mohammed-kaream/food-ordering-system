@@ -1,0 +1,41 @@
+/* Food Ordering System - one simple style sheet for all pages */
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 "Segoe UI", Arial, sans-serif; color: #2b2320; background: #fbf7f2; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 6vw; background: #fff; border-bottom: 1px solid #eadfd3; }
+nav { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; }
+a { color: #a63a12; text-decoration: none; }
+.logo { font-weight: 700; font-size: 20px; }
+.hello { color: #6d6059; }
+main { max-width: 960px; margin: 0 auto; padding: 24px 16px 60px; }
+h1 { font-size: 28px; margin: 8px 0 20px; }
+h2 { font-size: 18px; margin: 0 0 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.card { display: block; background: #fff; border: 1px solid #eadfd3; border-radius: 10px; padding: 18px; margin-bottom: 16px; color: inherit; }
+.grid .card { margin: 0; }
+.narrow { max-width: 420px; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+td .row { justify-content: flex-start; }
+label { display: block; margin-bottom: 14px; font-weight: 600; }
+input { width: 100%; padding: 10px; margin-top: 4px; font: inherit; border: 1px solid #cbbcae; border-radius: 6px; }
+input[type=radio], input[type=checkbox] { width: auto; margin: 0 6px 0 0; }
+input[type=number] { max-width: 120px; }
+.choice { font-weight: 400; margin: 6px 0 12px; }
+fieldset { border: 0; padding: 0; margin: 0 0 8px; }
+legend { font-weight: 600; }
+button, .button { display: inline-block; padding: 10px 16px; font: inherit; font-weight: 600; color: #fff; background: #b8431a; border: 0; border-radius: 6px; cursor: pointer; }
+button:hover, .button:hover { background: #933413; }
+button.link { padding: 0; color: #a63a12; background: none; }
+.search { display: flex; gap: 10px; margin-bottom: 18px; }
+.search input { margin: 0; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 10px 6px; border-bottom: 1px solid #f0e8df; }
+.total td { font-weight: 700; border: 0; }
+.message { padding: 10px 14px; border-radius: 6px; background: #e4f3e6; color: #1f5a2a; }
+.message.error { background: #fde8e4; color: #96230f; }
+.note { padding: 10px; background: #fff5d9; border-radius: 6px; }
+.badge { padding: 3px 12px; border-radius: 20px; font-weight: 600; background: #eee; }
+.pending, .awaiting-payment { background: #fff0c2; color: #6b4c00; }
+.preparing { background: #dcebff; color: #14427d; }
+.on-the-way { background: #e9e0ff; color: #4a2a99; }
+.delivered { background: #dbf2de; color: #1f5a2a; }
+.rejected { background: #fde8e4; color: #96230f; }
