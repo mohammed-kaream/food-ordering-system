@@ -7,12 +7,12 @@ a { color: #a63a12; text-decoration: none; }
 .logo { font-weight: 700; font-size: 20px; }
 .hello { color: #6d6059; }
 main { max-width: 960px; margin: 0 auto; padding: 24px 16px 60px; }
-h1 { font-size: 28px; margin: 8px 0 20px; }
+h1 { font-size: 28px; margin: 8px 0 20px; text-align: center; }
 h2 { font-size: 18px; margin: 0 0 6px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 300px)); justify-content: center; gap: 16px; }
 .card { display: block; background: #fff; border: 1px solid #eadfd3; border-radius: 10px; padding: 18px; margin-bottom: 16px; color: inherit; }
 .grid .card { margin: 0; }
-.narrow { max-width: 420px; }
+.narrow { max-width: 420px; margin-left: auto; margin-right: auto; }
 .row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 td .row { justify-content: flex-start; }
 label { display: block; margin-bottom: 14px; font-weight: 600; }
@@ -25,12 +25,12 @@ legend { font-weight: 600; }
 button, .button { display: inline-block; padding: 10px 16px; font: inherit; font-weight: 600; color: #fff; background: #b8431a; border: 0; border-radius: 6px; cursor: pointer; }
 button:hover, .button:hover { background: #933413; }
 button.link { padding: 0; color: #a63a12; background: none; }
-.search { display: flex; gap: 10px; margin-bottom: 18px; }
+.search { display: flex; gap: 10px; max-width: 640px; margin: 0 auto 18px; }
 .search input { margin: 0; }
 table { width: 100%; border-collapse: collapse; }
 th, td { text-align: left; padding: 10px 6px; border-bottom: 1px solid #f0e8df; }
 .total td { font-weight: 700; border: 0; }
-.message { padding: 10px 14px; border-radius: 6px; background: #e4f3e6; color: #1f5a2a; }
+.message { text-align: center; padding: 10px 14px; border-radius: 6px; background: #e4f3e6; color: #1f5a2a; }
 .message.error { background: #fde8e4; color: #96230f; }
 .note { padding: 10px; background: #fff5d9; border-radius: 6px; }
 .badge { padding: 3px 12px; border-radius: 20px; font-weight: 600; background: #eee; }
